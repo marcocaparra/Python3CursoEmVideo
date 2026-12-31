@@ -43,4 +43,4 @@ Na verificação com Python 3.13, dois arquivos apresentaram erros de sintaxe: a
 
 ## Autoria e créditos
 
-Resoluções e anotações de [Marco Caparra](https://www.linkedin.com/in/marco-caparra-b20b5a333/), com base nas aulas e nos desafios do professor Gustavo Guanabara, do Curso em Vídeo.
+Preparei estas resoluções e anotações com base nas aulas e nos desafios do professor Gustavo Guanabara, do Curso em Vídeo. [Meu LinkedIn](https://www.linkedin.com/in/marco-caparra-b20b5a333/).
